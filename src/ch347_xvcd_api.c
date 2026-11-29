@@ -104,7 +104,7 @@ int ch347_open(dev_ctx *ch347_ctx)
     }
 
     // claim interface x
-    int interface_num = 4;
+    int interface_num = 2;
     ret = libusb_claim_interface(ch347_ctx->op_handle, interface_num);
     if (ret < 0) {
         printf("libusb_claim_interface failed: %s\n", libusb_error_name(ret));
